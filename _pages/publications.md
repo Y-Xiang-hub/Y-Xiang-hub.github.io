@@ -19,29 +19,40 @@ author_profile: true
 
 <div style="margin: 3px 0; padding: 3px;">
   <ul style="margin: 0; padding-left: 20px; font-size: 0.95em; color: #555; line-height: 1.6;">
-  <li>
-  <strong>
-    <a href="https://arxiv.org/abs/2611.32389" style="text-decoration: none; color: #007acc;">
-      AgentBank: Banking on Blockchain Agentic Payments
-    </a>
-  </strong><br />
-  <span>
-    Y. Xiang, M. Perešíni, Y. Lei, Y. Li, Y. Zhang, A. Deppeler, T. H. Yuen, S. Chen, Q. Wang, and B. Stiller
-  </span><br />
-  <em style="font-size: 0.9em; color: #888;">arXiv preprint, 2026.</em>
-</li>
-  <li>
-    <strong>
-      <a href="https://doi.org/10.1109/ICBC67748.2026.11575527" style="text-decoration: none; color: #007acc;">
-        SoK: Stablecoins in Retail Payments
-      </a>
-    </strong><br />
-    <span>
-      Y. Li, Y. Xiang, Q. Wang, T. H. Yuen, A. Deppeler, and J. Yu
-    </span><br />
-    <em style="font-size: 0.9em; color: #888;">IEEE International Conference on Blockchain and Cryptocurrency (ICBC), 2026.</em>
+    <li>
+      <strong>
+        <a href="https://arxiv.org/abs/2611.32389" style="text-decoration: none; color: #007acc;">
+          AgentBank: Banking on Blockchain Agentic Payments
+        </a>
+      </strong><br />
+      <span>
+        Y. Xiang, M. Perešíni, Y. Lei, Y. Li, Y. Zhang, A. Deppeler, T. H. Yuen, S. Chen, Q. Wang, and B. Stiller
+      </span><br />
+      <em style="font-size: 0.9em; color: #888;">arXiv preprint, 2026.</em>
     </li>
-        <li>
+    <li>
+      <strong>
+        <a href="https://arxiv.org/abs/2612.14298" style="text-decoration: none; color: #007acc;">
+          Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis
+        </a>
+      </strong><br />
+      <span>
+        Y. Xiang, W. Wang, Y. Li, T. H. Yuen, A. Deppeler, and Q. Wang
+      </span><br />
+      <em style="font-size: 0.9em; color: #888;">arXiv preprint, 2026.</em>
+    </li>
+    <li>
+      <strong>
+        <a href="https://doi.org/10.1109/ICBC67748.2026.11575527" style="text-decoration: none; color: #007acc;">
+          SoK: Stablecoins in Retail Payments
+        </a>
+      </strong><br />
+      <span>
+        Y. Li, Y. Xiang, Q. Wang, T. H. Yuen, A. Deppeler, and J. Yu
+      </span><br />
+      <em style="font-size: 0.9em; color: #888;">IEEE International Conference on Blockchain and Cryptocurrency (ICBC), 2026.</em>
+    </li>
+    <li>
       <strong>
         <a href="https://doi.org/10.1109/ICBC67748.2026.11575489" style="text-decoration: none; color: #007acc;">
           Measuring Memecoin Fragility
@@ -55,12 +66,12 @@ author_profile: true
     <li>
       <strong>
         <a href="https://arxiv.org/abs/2604.03733" style="text-decoration: none; color: #007acc;">
-        SoK: Blockchain Agent-to-Agent Payments
-      </a>
-    </strong><br />
-    <span>
-      Y. Zhang, Y. Xiang, Y. Lei, Q. Wang, T. Qiu, Y. Sun, S. Zarkov, T. H. Yuen, A. Deppeler, J. Yu, and K. Y. Lam
-    </span><br />
+          SoK: Blockchain Agent-to-Agent Payments
+        </a>
+      </strong><br />
+      <span>
+        Y. Zhang, Y. Xiang, Y. Lei, Q. Wang, T. Qiu, Y. Sun, S. Zarkov, T. H. Yuen, A. Deppeler, J. Yu, and K. Y. Lam
+      </span><br />
       <em style="font-size: 0.9em; color: #888;">Blockchain: Research and Applications, 2026.</em>
     </li>
     <li>
@@ -76,7 +87,6 @@ author_profile: true
     </li>
   </ul>
 </div>
-
 # Blockchain Analysis
 
 <div style="margin: 3px 0; padding: 3px;">
