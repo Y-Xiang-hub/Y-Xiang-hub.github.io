@@ -189,22 +189,7 @@ Selected Publications
     Y. Zhang, Y. Xiang, Y. Lei, Q. Wang, T. Qiu, Y. Sun, S. Zarkov, T. H. Yuen, A. Deppeler, J. Yu, and K. Y. Lam
   </span> <br />
   <em style="font-size: 0.9em; color: #888;">
-    Blockchain: Research and Applications, 2026.
-  </em>
-</div>
-
-
-<div style="margin: 3px 0; padding: 3px;">
-  <strong>
-    <a href="https://doi.org/10.1109/ICBC67748.2026.11575489" style="text-decoration: none; color: #007acc;">
-      Measuring Memecoin Fragility
-    </a>
-  </strong> <br />
-  <span style="font-size: 0.95em; color: #555;">
-    Y. Xiang, Q. Fu, Y. Li, Q. Wang, T. H. Yuen, and J. Yu
-  </span> <br />
-  <em style="font-size: 0.9em; color: #888;">
-    IEEE International Conference on Blockchain and Cryptocurrency (ICBC), 2026.
+    Blockchain: Research and Applications, 2027.
   </em>
 </div>
 
@@ -233,19 +218,5 @@ Selected Publications
   </span> <br />
   <em style="font-size: 0.9em; color: #888;">
     IEEE Transactions on Information Forensics and Security, 2024.
-  </em>
-</div>
-
-<div style="margin: 3px 0; padding: 3px;">
-  <strong>
-    <a href="https://doi.org/10.1109/BigData55660.2022.10020980" style="text-decoration: none; color: #007acc;">
-      Leveraging Subgraph Structure for Exploration and Analysis of Bitcoin Address
-    </a>
-  </strong> <br />
-  <span style="font-size: 0.95em; color: #555;">
-    Y. Xiang, T. Li, and Y. Li
-  </span> <br />
-  <em style="font-size: 0.9em; color: #888;">
-    IEEE International Conference on Big Data (Big Data), 2022.
   </em>
 </div>
