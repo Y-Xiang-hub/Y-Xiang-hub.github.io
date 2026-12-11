@@ -112,12 +112,6 @@ author_profile: true
         Y. Lei, Y. Xiang, T. H. Yuen, A. Deppeler, and K. K. R. Choo
       </span><br />
       <em style="font-size: 0.9em; color: #888;">arXiv preprint, 2026.</em><br />
-      <a href="https://github.com/yuchen-lei/llm4tg" style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block; margin-right: 4px;"
-         onmouseover="this.style.backgroundColor='#1a6f5c'"
-         onmouseout="this.style.backgroundColor='#20c997'">code</a>
-      <a href="https://www.kaggle.com/datasets/lemonx/basd8" style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block;"
-         onmouseover="this.style.backgroundColor='#1a6f5c'"
-         onmouseout="this.style.backgroundColor='#20c997'">data</a>
     </li>
     <li>
       <strong>
@@ -129,12 +123,6 @@ author_profile: true
         Y. Xiang, Y. Lei, D. Bao, T. Li, Q. Yang, W. Liu, W. Ren, and K. K. R. Choo
       </span><br />
       <em style="font-size: 0.9em; color: #888;">IEEE Transactions on Information Forensics and Security, 2024.</em><br />
-      <a href="https://github.com/Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis" style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block; margin-right: 4px;"
-         onmouseover="this.style.backgroundColor='#1a6f5c'"
-         onmouseout="this.style.backgroundColor='#20c997'">code</a>
-      <a href="https://www.kaggle.com/datasets/lemonx/babd13" style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block;"
-         onmouseover="this.style.backgroundColor='#1a6f5c'"
-         onmouseout="this.style.backgroundColor='#20c997'">data</a>
     </li>
     <li>
       <strong>
@@ -157,15 +145,6 @@ author_profile: true
     Y. Xiang, T. Li, and Y. Li
   </span><br />
   <em style="font-size: 0.9em; color: #888;">IEEE International Conference on Big Data (Big Data), 2022.</em><br />
-  <a href="https://www.kaggle.com/datasets/lemonx/basd8" 
-     style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block; margin-right: 4px;"
-     onmouseover="this.style.backgroundColor='#1a6f5c'"
-     onmouseout="this.style.backgroundColor='#20c997'">data</a>
-  <a href="https://Y-Xiang-hub.github.io/files/BigData22.mp4" 
-     style="background-color: #20c997; color: white; padding: 1px 4px; text-decoration: none; border-radius: 4px; display: inline-block;"
-     onmouseover="this.style.backgroundColor='#1a6f5c'"
-     onmouseout="this.style.backgroundColor='#20c997'" 
-     target="_blank">video</a>
 </li>
     <li>
       <strong>
