@@ -92,7 +92,7 @@ author_profile: true
 
 <div style="margin: 3px 0; padding: 3px;">
   <ul style="margin: 0; padding-left: 20px; font-size: 0.95em; color: #555; line-height: 1.6;">
-   <li>
+  <li>
   <strong>
     <a href="" style="text-decoration: none; color: #007acc; pointer-events: none;" tabindex="-1">
       The <i>Tell</i> in the Ring: Rethinking Monero’s Ring Privacy via Mining Rewards
