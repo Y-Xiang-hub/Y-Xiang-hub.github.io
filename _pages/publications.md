@@ -87,10 +87,22 @@ author_profile: true
     </li>
   </ul>
 </div>
+
 # Blockchain Analysis
 
 <div style="margin: 3px 0; padding: 3px;">
   <ul style="margin: 0; padding-left: 20px; font-size: 0.95em; color: #555; line-height: 1.6;">
+    <li>
+  <strong>
+    <a href="" style="text-decoration: none; color: #007acc;">
+      The <i>Tell</i> in the Ring: Rethinking Monero’s Ring Privacy via Mining Rewards
+    </a>
+  </strong><br />
+  <span>
+    Q. Fu, H. Zheng, Y. Xiang, Y.-T. Chen, J. K. Liu, S. Pan, Q. Wang, W. Wang, and T. H. Yuen
+  </span><br />
+  <em style="font-size: 0.9em; color: #888;">Financial Cryptography and Data Security (FC), 2027.</em><br />
+    </li>
     <li>
       <strong>
         <a href="https://arxiv.org/abs/2611.02530" style="text-decoration: none; color: #007acc;">
