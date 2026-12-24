@@ -94,7 +94,7 @@ author_profile: true
   <ul style="margin: 0; padding-left: 20px; font-size: 0.95em; color: #555; line-height: 1.6;">
   <li>
   <strong>
-    <a href="" style="text-decoration: none; color: #007acc;">
+    <a href="http://arxiv.org/abs/2612.38402" style="text-decoration: none; color: #007acc;">
       The Tell in the Ring: Rethinking Monero’s Ring Privacy via Mining Rewards
     </a>
   </strong><br />
