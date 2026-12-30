@@ -34,7 +34,6 @@ redirect_from:
 
 
 # Invited Reviewer
-
 <div style="
   display: grid;
   grid-template-columns: 1em 1fr;
@@ -45,9 +44,7 @@ redirect_from:
 ">
   <strong>A</strong>
   <span>
-    <abbr title="ACM Distributed Ledger Technologies: Research and Practice">ACM DLT</abbr> ·
-    <abbr title="ACM Transactions on Knowledge Discovery from Data">ACM TKDD</abbr> ·
-    Applied Intelligence · Applied Soft Computing
+    ACM DLT · ACM TKDD · Applied Intelligence · Applied Soft Computing
   </span>
 
   <strong>B</strong>
@@ -63,34 +60,23 @@ redirect_from:
   </span>
 
   <strong>E</strong>
-  <span>
-    <abbr title="Engineering Applications of Artificial Intelligence">EAAI</abbr> ·
-    <abbr title="Expert Systems with Applications">ESWA</abbr>
-  </span>
+  <span>EAAI · ESWA</span>
 
   <strong>F</strong>
   <span>Finance Research Open</span>
 
   <strong>I</strong>
   <span>
-    IEEE Intelligent Systems ·
-    <abbr title="IEEE/CAA Journal of Automatica Sinica">IEEE/CAA JAS</abbr> ·
-    <abbr title="IEEE Transactions on Dependable and Secure Computing">IEEE TDSC</abbr> ·
-    <abbr title="IEEE Transactions on Information Forensics and Security">IEEE TIFS</abbr> ·
-    <abbr title="IEEE Transactions on Intelligent Transportation Systems">IEEE TITS</abbr> ·
-    IET Blockchain ·
-    <abbr title="Information Processing and Management">IP&amp;M</abbr> ·
-    Information Sciences
+    IEEE Intelligent Systems · IEEE/CAA JAS ·
+    IEEE TDSC · IEEE TIFS · IEEE TITS ·
+    IET Blockchain · IP&amp;M · Information Sciences
   </span>
 
   <strong>J</strong>
-  <span>
-    <abbr title="Journal of Information Security and Applications">JISA</abbr> ·
-    <abbr title="Journal of Network and Computer Applications">JNCA</abbr>
-  </span>
+  <span>JISA · JNCA</span>
 
   <strong>K</strong>
-  <span>Knowledge-Based Systems</span>
+  <span>KBS</span>
 
   <strong>N</strong>
   <span>Neural Networks · Neurocomputing</span>
@@ -98,7 +84,6 @@ redirect_from:
   <strong>S</strong>
   <span>Strategic Business Research</span>
 </div>
-
 
 
 <!-- # Intership -->
