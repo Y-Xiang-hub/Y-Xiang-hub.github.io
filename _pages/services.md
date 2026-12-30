@@ -34,36 +34,71 @@ redirect_from:
 
 # Invited Reviewer
 
-<ul style="margin: 0; padding-left: 20px; font-size: 0.95em; color: #555; line-height: 1.6;">
-  <li>Applied Intelligence</li>
-  <li>Applied Soft Computing</li>
-  <li>ACM Transactions on Knowledge Discovery from Data</li>
-  <li>ACM Distributed Ledger Technologies: Research and Practice</li>
-  <li>Blockchain: Research and Applications</li>
-  <li>Computer Networks</li>
-  <li>Computers & Security</li>
-  <li>Computer Communications</li>
-  <li>Computer Standards & Interfaces</li>
-  <li>Computers & Industrial Engineering</li>
-  <li>Computers and Electrical Engineering</li>
-  <li>Expert Systems with Applications</li>
-  <li>Engineering Applications of Artificial Intelligence</li>
-  <li>Finance Research Open</li>
-  <li>IET Blockchain</li>
-  <li>Information Sciences</li>
-  <li>Information Processing and Management</li>
-  <li>IEEE Intelligent Systems</li>
-  <li>IEEE/CAA Journal of Automatica Sinica</li>
-  <li>IEEE Transactions on Dependable and Secure Computing</li>
-  <li>IEEE Transactions on Intelligent Transportation Systems</li>
-  <li>IEEE Transactions on Information Forensics and Security</li>
-  <li>Journal of Network and Computer Applications</li>
-  <li>Journal of Information Security and Applications</li>
-  <li>Knowledge-Based Systems</li>
-  <li>Neural Networks</li>
-  <li>Neurocomputing</li>
-  <li>Strategic Business Research</li>
-</ul>
+<h1>Invited Reviewer</h1>
+
+<div style="
+  display: grid;
+  grid-template-columns: 1em 1fr;
+  gap: 0.4em 0.8em;
+  font-size: 0.95em;
+  color: #555;
+  line-height: 1.6;
+">
+  <strong>A</strong>
+  <span>
+    <abbr title="ACM Distributed Ledger Technologies: Research and Practice">ACM DLT</abbr> ·
+    <abbr title="ACM Transactions on Knowledge Discovery from Data">ACM TKDD</abbr> ·
+    Applied Intelligence · Applied Soft Computing
+  </span>
+
+  <strong>B</strong>
+  <span>Blockchain: Research and Applications</span>
+
+  <strong>C</strong>
+  <span>
+    Computer Communications · Computer Networks ·
+    Computer Standards &amp; Interfaces ·
+    Computers and Electrical Engineering ·
+    Computers &amp; Industrial Engineering ·
+    Computers &amp; Security
+  </span>
+
+  <strong>E</strong>
+  <span>
+    <abbr title="Engineering Applications of Artificial Intelligence">EAAI</abbr> ·
+    <abbr title="Expert Systems with Applications">ESWA</abbr>
+  </span>
+
+  <strong>F</strong>
+  <span>Finance Research Open</span>
+
+  <strong>I</strong>
+  <span>
+    IEEE Intelligent Systems ·
+    <abbr title="IEEE/CAA Journal of Automatica Sinica">IEEE/CAA JAS</abbr> ·
+    <abbr title="IEEE Transactions on Dependable and Secure Computing">IEEE TDSC</abbr> ·
+    <abbr title="IEEE Transactions on Information Forensics and Security">IEEE TIFS</abbr> ·
+    <abbr title="IEEE Transactions on Intelligent Transportation Systems">IEEE TITS</abbr> ·
+    IET Blockchain ·
+    <abbr title="Information Processing and Management">IP&amp;M</abbr> ·
+    Information Sciences
+  </span>
+
+  <strong>J</strong>
+  <span>
+    <abbr title="Journal of Information Security and Applications">JISA</abbr> ·
+    <abbr title="Journal of Network and Computer Applications">JNCA</abbr>
+  </span>
+
+  <strong>K</strong>
+  <span>Knowledge-Based Systems</span>
+
+  <strong>N</strong>
+  <span>Neural Networks · Neurocomputing</span>
+
+  <strong>S</strong>
+  <span>Strategic Business Research</span>
+</div>
 
 
 
