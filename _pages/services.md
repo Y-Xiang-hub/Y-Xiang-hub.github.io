@@ -32,9 +32,8 @@ redirect_from:
   </li>
 </ul>
 
-# Invited Reviewer
 
-<h1>Invited Reviewer</h1>
+# Invited Reviewer
 
 <div style="
   display: grid;
